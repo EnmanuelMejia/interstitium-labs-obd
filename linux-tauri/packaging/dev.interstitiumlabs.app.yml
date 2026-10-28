@@ -1,0 +1,37 @@
+# Flatpak manifest — Interstitium Labs (Flathub submission draft)
+# Submission route: PR to github.com/flathub (new-app repo request via the
+# Flathub new-submission issue flow), manifest + metainfo + desktop file.
+# Flathub requires the app be buildable from these sources; the Rust crate and
+# this manifest are the submission unit. See ../README.md "Distribution".
+app-id: dev.interstitiumlabs.app
+runtime: org.gnome.Platform
+runtime-version: '47'
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: interstitium-labs
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+  - --share=network
+  - --socket=pulseaudio
+  - --talk-name=org.freedesktop.Notifications
+build-options:
+  append-path: /usr/lib/sdk/rust-stable/bin
+  env:
+    CARGO_HOME: /run/build/interstitium-labs/cargo
+modules:
+  - name: interstitium-labs
+    buildsystem: simple
+    build-commands:
+      - cargo --offline fetch --manifest-path src-tauri/Cargo.toml --locked || true
+      - cargo build --release --manifest-path src-tauri/Cargo.toml
+      - install -Dm755 src-tauri/target/release/interstitium-labs /app/bin/interstitium-labs
+      - install -Dm644 packaging/dev.interstitiumlabs.app.desktop /app/share/applications/dev.interstitiumlabs.app.desktop
+      - install -Dm644 packaging/dev.interstitiumlabs.app.metainfo.xml /app/share/metainfo/dev.interstitiumlabs.app.metainfo.xml
+      - install -Dm644 src-tauri/icons/icon.png /app/share/icons/hicolor/1024x1024/apps/dev.interstitiumlabs.app.png
+    sources:
+      - type: dir
+        path: ..

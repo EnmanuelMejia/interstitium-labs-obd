@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.interstitiumlabs.app</id>
+  <name>Interstitium Labs</name>
+  <summary>AI tutoring, bootcamps &amp; certification prep — 671 programs · 32 courses</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Proprietary</project_license>
+  <developer_name>Interstitium Labs</developer_name>
+  <description>
+    <p>Interstitium Labs is the university run by AI tutors Noah AI and Genesis AI: job-required certification prep, degree programs, and AI engineering across 671 programs · 32 courses.</p>
+    <p>Start free with the Undocumented Lab — free forever. Full programs run $249 single · $549 bundle · $999 Lifetime All-Access, purchased on the web; this native Linux app is your door into the university, with system tray, native notifications, and deep links.</p>
+  </description>
+  <launchable type="desktop-id">dev.interstitiumlabs.app</launchable>
+  <provides>
+    <binary>interstitium-labs</binary>
+  </provides>
+  <url type="homepage">https://interstitiumlabs.dev/start/</url>
+  <url type="help">https://interstitiumlabs.dev/start/</url>
+  <categories>
+    <category>Education</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+</component>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=1920"/>
+<title>Interstitium Labs</title>
+<style>
+  html,body{margin:0;padding:0;background:#050E1B;color:#EAF2FF;font-family:Arial,Helvetica,sans-serif;}
+  .boot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;}
+  .boot img{width:300px;height:300px;}
+  .name{font-size:54px;font-weight:700;letter-spacing:1px;}
+  .line{font-size:28px;color:#9FB8D8;}
+</style>
+<script>
+  // Hosted-shell pattern: the packaged .ipk is a thin loader.
+  // All product surface lives in the estate web app (one shared codebase),
+  // which detects the TV client and serves the 10-foot interface.
+  window.addEventListener('load', function () {
+    setTimeout(function () { location.replace('https://interstitiumlabs.dev/?client=webos-tv'); }, 400);
+  });
+</script>
+</head>
+<body>
+  <div class="boot">
+    <img src="icon-400.png" alt="Interstitium Labs"/>
+    <div class="name">Interstitium Labs</div>
+    <div class="line">671 programs · 32 courses — the Undocumented Lab is free forever</div>
+  </div>
+</body>
+</html>

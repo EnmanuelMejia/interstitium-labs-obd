@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Interstitium Labs — Samsung Tizen TV web application widget configuration.
+  Package with Tizen Studio (TV profile) into a signed .wgt for the Samsung Apps TV Seller Office.
+  The application id/package below are SCAFFOLD VALUES: they are finalized and bound to the
+  Samsung certificate at Seller Office registration (see README.md).
+-->
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://interstitiumlabs.dev/tv/tizen" version="1.0.0" viewmodes="fullscreen">
+    <access origin="*" subdomains="true"/>
+    <tizen:application id="ILTV000001.InterstitiumLabsTV" package="ILTV000001" required_version="6.0"/>
+    <content src="index.html"/>
+    <description>Interstitium Labs — the university run by AI tutors Noah AI and Genesis AI. Job-required certification prep, degree programs, and AI engineering: 671 programs · 32 courses. Prices up front: $249 single · $549 bundle · $999 Lifetime All-Access. The Undocumented Lab is free forever.</description>
+    <feature name="http://tizen.org/feature/screen.size.all"/>
+    <icon src="icon-512x423.png"/>
+    <name>Interstitium Labs</name>
+    <tizen:profile name="tv"/>
+    <tizen:setting background-support="disable" encryption="disable" hwkey-event="enable" install-location="internal-only" screen-orientation="landscape"/>
+</widget>

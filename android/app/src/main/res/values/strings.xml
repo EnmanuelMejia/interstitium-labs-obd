@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">IL OBD-II Scanner</string>
+    <string name="title_activity_main">IL OBD-II Scanner</string>
+    <string name="package_name">dev.interstitiumlabs.obd</string>
+    <string name="custom_url_scheme">dev.interstitiumlabs.obd</string>
+</resources>

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Interstitium Labs
+GenericName=AI University
+Comment=AI tutoring, bootcamps & certification prep — tutored by Noah AI + Genesis AI
+Exec=interstitium-labs
+Icon=dev.interstitiumlabs.app
+Terminal=false
+Type=Application
+Categories=Education;
+Keywords=education;certification;bootcamp;ai;tutoring;courses;
+StartupWMClass=dev.interstitiumlabs.app
