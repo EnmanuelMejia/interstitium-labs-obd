@@ -61,6 +61,14 @@
       document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
       tab.classList.add('active');
       $('view-' + tab.dataset.view).classList.add('active');
+      /* Reset scroll on every view switch: the page is one shared scroller,
+       * so a scroll offset earned on one view would otherwise strand the
+       * next view's header controls above the visible viewport (their
+       * accessibility bounds collapse to zero height there and scripted
+       * taps miss). Every view starts at its top. */
+      window.scrollTo(0, 0);
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
     });
   });
 

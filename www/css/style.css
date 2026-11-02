@@ -6,7 +6,7 @@
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;}
-body{padding-bottom:118px}
+body{padding-bottom:0}
 .hidden{display:none !important}
 
 .topbar{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
@@ -24,7 +24,7 @@ body{padding-bottom:118px}
 .sim-banner{background:var(--sim);color:#191100;font-weight:800;text-align:center;
   padding:8px 10px;font-size:13px;letter-spacing:.02em}
 
-main{padding:14px 14px 6px}
+main{padding:14px 14px calc(132px + env(safe-area-inset-bottom, 0px))}
 .view{display:none}
 .view.active{display:block}
 h2{font-size:19px;margin:4px 0 12px}
@@ -41,21 +41,23 @@ h2{font-size:19px;margin:4px 0 12px}
 .row.end{justify-content:flex-end}
 
 .btn{appearance:none;border:1px solid var(--line);background:var(--panel2);color:var(--text);
-  border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600;cursor:pointer}
+  border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  min-height:48px;flex:none}
 .btn:active{transform:scale(.98)}
 .btn[disabled]{opacity:.4;pointer-events:none}
 .btn-primary{background:var(--accent);border-color:var(--accent);color:#04101f}
 .btn-danger{background:transparent;border-color:var(--bad);color:var(--bad)}
 .btn-demo{background:var(--sim);border-color:var(--sim);color:#191100;width:100%}
 .btn-ghost{background:transparent}
-.btn-sm{padding:7px 11px;font-size:13px}
+.btn-sm{padding:7px 11px;font-size:13px;min-height:44px}
 
 .last-adapter{display:flex;justify-content:space-between;align-items:center;gap:8px;
   background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:10px 0;font-size:13px}
 
 .device-list{margin-top:10px;display:flex;flex-direction:column;gap:8px}
 .device{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;width:100%;
-  background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--text);cursor:pointer}
+  min-height:56px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--text);cursor:pointer}
 .device .d-name{font-weight:700;font-size:14px}
 .device .d-meta{font-size:12px;color:var(--dim)}
 .device .d-tag{font-size:11px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--dim)}
@@ -100,7 +102,8 @@ h2{font-size:19px;margin:4px 0 12px}
 
 .tabbar{position:fixed;left:0;right:0;bottom:26px;z-index:10;display:flex;background:rgba(8,12,22,.98);
   border-top:1px solid var(--line)}
-.tab{flex:1;background:none;border:none;color:var(--dim);font-size:13px;font-weight:600;padding:13px 2px 11px;cursor:pointer}
+.tab{flex:1;background:none;border:none;color:var(--dim);font-size:13px;font-weight:600;padding:13px 2px 11px;cursor:pointer;
+  min-height:52px;display:flex;align-items:center;justify-content:center}
 .tab.active{color:var(--accent)}
 .app-footer{position:fixed;left:0;right:0;bottom:0;z-index:10;text-align:center;font-size:10.5px;color:var(--dim);
   background:rgba(5,8,15,.97);padding:5px 8px;border-top:1px solid var(--line)}
